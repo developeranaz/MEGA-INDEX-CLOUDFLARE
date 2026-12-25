@@ -155,6 +155,16 @@ Use this method if you only want to access public MEGA shared links and don't ne
 11. Click **Visit** to open your MEGA Cloudflare Index.
 
 
+##  Folder Downloader
+
+You can also download an entire MEGA folder directly on Windows using the MEGA Cloudflare Index.
+
+Folder Downloader:
+https://developeranaz.github.io/webapps/mega.nz/mega-folder-dl.html
+
+Simply provide your Cloudflare Worker index URL, and the tool will generate a Windows download script for downloading the folder and its contents.
+
+It supports folder downloads while preserving the folder structure and is designed for resumable downloads.
 
 ## License
 
